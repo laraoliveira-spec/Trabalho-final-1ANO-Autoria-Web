@@ -1,11 +1,101 @@
 body {
-background-color: ;
+    background-color: lightsteelblue;
+    color:midnightblue;
 }
 
 section {
 
 }
 
-figure {
+h2{
+    text-align: center;
+}
 
+figure img{
+    width: 875px;
+    height: 500px;
+    display: block;
+    margin: auto;
+/*display: block e margin: auto centralizam a imagem.*/
+}
+
+.galeria-primogemas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.galeria-primogemas figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.galeria-primogemas img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+.galeria-primogemas figcaption {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/*#primogemas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#primogemas figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#primogemas img {
+    width: 300px;
+    height: 300px;
+}
+
+#primogemas figcaption {
+    text-align: center;
+    margin-top: 10px;
+}*/
+
+#exemplo img {
+    width: 600px;
+    height: 1000px;
+}
+
+#tiro img {
+    width: 700px;
+    height: 400px;
+}
+
+#armas {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#fase1 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#fase2 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#qiqiechiori {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }

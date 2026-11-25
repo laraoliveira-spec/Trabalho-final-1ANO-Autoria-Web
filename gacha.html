@@ -118,11 +118,13 @@
                     Cada fase geralmente dura aproximadamente 20 dias.<br>
                     Em cada fase, existe geralmente 2 banners de personagem simultaneamente, que compartilham os mesmos 4 estrelas em destaque em cada fase.</p>
                 <h3>Exemplo de banner (Versão 4.5):</h3>
-                    <figure>
                         <h4>Fase 1:</h4>
+                    <figure id="fase1">
                             <img src="images_gacha/pitychiori.jpeg" alt="Banner da Chiori">
                             <img src="images_gacha/pityitto.jpeg" alt="Banner do Arataki Itto">
-                        <h4>Fase 2:</h4>
+                    </figure>
+                    <h4>Fase 2:</h4>
+                    <figure id="fase2">
                             <img src="images_gacha/pityneuvillete.jpeg" alt="Banner do Neuvillete">
                             <img src="images_gacha/pitykazuha.jpeg" alt="Banner do Kaedehara Kazuha">
                     </figure>
@@ -158,7 +160,7 @@
                 Porém, desde a versão 5.0, existe também uma mecânica chamada Capturing Radiance, que altera a probabilidade consolidada.<br> 
                 Atualmente, a chance consolidada de conseguir o personagem promocional é de 55%.</p>
             <h2>E se eu perder o 50/50?</h2>
-                <figure>
+                <figure id="qiqiechiori">
                     <img src="images_gacha/chiori2.jpeg" alt="Chiori">
                         <p>Chiori<br> Personagem promocional<br> Ganhou o 50/50!</p>
                     <img src="images_gacha/qiqi.jpeg" alt="Qiqi">
@@ -180,9 +182,11 @@
                         <p>Isso acontece mesmo que você tenha conseguido a garantia em outro banner de personagem.<br>
                         Os dois banners limitados simultâneos também compartilham o mesmo pity e a mesma situação de garantia.</p>
                 <h2>Captura do Esplendor</h2>
-                    <figure>
+                    <figure id="exemplo">
                         <img src="images_gacha/captura_do_esplendor.jpeg" alt="Captura do Esplendor">
-                        <img src="images_gacha/captura_do_esplendor2.jpeg" alt="Captura do Esplendor 2">
+                    </figure>
+                    <figure id="tiro">
+                        <img src="images_gacha/captura_do_esplendor3.jpg" alt="Captura do Esplendor 2">
                     </figure>
                         <p>Essa mecânica foi introduzida na versão 5.0.<br>
                         Ela foi criada para diminuir as sequências de perdas de 50/50.<br>
@@ -200,6 +204,7 @@
             <h2>O banner de armas</h2>
                 <figure>
                     <img src="images_gacha/banner_de_arma.jpeg" alt="Banner de arma">
+                </figure>
                         <p>O banner de armas é um pouco diferente do banner de personagens.<br>
                         Nele, você encontra duas armas 5★ promocionais simultaneamente.<br>
                         Por exemplo, imagine que estejam disponíveis:</p>
@@ -210,10 +215,14 @@
                         <p>Você pode escolher uma delas através do sistema chamado Caminho Divino (Epitomized Path).</p>
                 <h3>Como funciona?</h3>
                         <p>Quando você seleciona sua arma desejada:</p>
+                <figure class="armas">
                     <img src="images_gacha/arma1.jpeg" alt="Arma 1">
-                        <p>Arma 1(Chiori) Arma Selecionada.</p>
+                        <figcaption>Arma 1(Chiori) Arma Selecionada.</figcaption>
+                </figure>
+                <figure>
                     <img src="images_gacha/arma2.jpeg" alt="Arma 2">
-                        <p>Arma 2(Itto).</p>
+                        <figcaption>Arma 2(Itto).</figcaption>
+                </figure>
                         <p>Se você conseguir a arma 2, recebe 1 ponto do destino. Seu próximo 5★ será a arma 1.<br> O banner de armas possui:</p>
                     <ul>
                         <li>Hard pity de 80 desejos.</li>
@@ -222,7 +231,6 @@
                         <li>Limite de 1 Ponto de Destino para garantir a arma escolhida.</li>
                     </ul>
                         <p>ATENÇÃO: os Pontos de Destino não são transferidos quando o banner de armas termina. Portanto, o pity pode continuar no próximo banner, mas os pontos são zerados!!!</p>
-                </figure>
         </section>
         <section>
             <h2>O banner permanente (Mochileiro):</h2>
@@ -276,14 +284,22 @@
             <h2>Como funciona a moeda dos desejos?</h2>
                 <figure>
                     <img src="images_gacha/oracoes.jpeg" alt="Orações">
-                        <p>A moeda principal utilizada para conseguir desejos é a Gema Essencial (Primogem).</p>
-                    <img src="images_gacha/primogemas.jpeg" alt="Gemas">
-                        <p>Gema Essencial:<br> 160 por desejo.</p>
-                    <img src="images_gacha/destino_entrelacado.jpeg" alt="Destino Entrelaçado">
-                        <p>Destino Estrelaçado:<br> 1 Um desejo banner limitado.</p>
-                    <img src="images_gacha/destino_familiar.jpeg" alt="Destino Familiar">
-                        <p>Destino Familiar:<br> 1 Um desejo no banner permanente</p>
                 </figure>
+                        <p>A moeda principal utilizada para conseguir desejos é a Gema Essencial (Primogem).
+            <div class="galeria-primogemas">
+                <figure>
+                    <img src="images_gacha/primogemas.jpeg" alt="Gemas">
+                        <figcaption>Gema Essencial:<br> 160 por desejo.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images_gacha/destino_entrelacado.jpeg" alt="Destino Entrelaçado">
+                        <figcaption>Destino Estrelaçado:<br> 1 Um desejo banner limitado.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images_gacha/destino_familiar.jpeg" alt="Destino Familiar">
+                        <figcaption>Destino Familiar:<br> 1 Um desejo no banner permanente</figcaption>
+                </figure>
+            </div>
                         <p>As Gemas Essenciais podem ser obtidas por meio de:</p>
                     <ul>
                         <li>Missões principais e secundárias.</li>
