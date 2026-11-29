@@ -1,6 +1,11 @@
+h1{
+    font-family: "Genshin1", sans-serif;
+}
+
 body {
     background-color: lightsteelblue;
     color:midnightblue;
+    font-family: "Genshin2", sans-serif;
 }
 
 section {
@@ -17,6 +22,18 @@ figure img{
     display: block;
     margin: auto;
 /*display: block e margin: auto centralizam a imagem.*/
+}
+
+@font-face {
+    font-family: "Genshin1";
+    src: url("fonte_genshin/Genshin\ Impact\ DRIP\ FONT.ttf")
+format("truetype");
+}
+
+@font-face {
+    font-family: "Genshin2";
+    src: url("fonte_genshin/zhcn.ttf")
+format("truetype");
 }
 
 .galeria-primogemas {

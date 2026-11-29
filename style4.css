@@ -1,3 +1,91 @@
+h1{
+    font-family: "Genshin1", sans-serif;
+    color: #374881;
+    text-align: center;
+    margin-left: 200px;
+}
+
+h2{
+    color: #57609B;
+}
+
+h3{
+    color: #374881;
+}
+
+header h3{
+    color: #d9e2cf;
+}
+
+body {
+    background-color:#b0c4de;
+    font-family: "Genshin2", sans-serif;
+    margin: 0;
+}
+
 img{
     width: 300px;
+    border-radius: 20px;
+    border: 2px solid #bc9d52;
+}
+
+main{
+    text-align: center;
+    margin-left: 220px;
+}
+
+p{
+    max-width: 800px;
+    margin: auto;
+    color: #25242f;
+}
+
+a:hover{
+    color: #bc9d52;
+}
+
+header{
+    background-color: #374881;
+    width: 200px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+}
+
+header nav{
+    float: left;
+    width: 200px;
+}
+
+header a{
+    text-decoration: none;
+}
+
+nav{
+    padding: 15px;
+    border-radius: 10px;
+}
+
+nav a{
+    color: #d9e2cf;
+    text-decoration: none;
+}
+
+hr{
+    border-color: #c4b582;
+    width: 80%;
+    margin: auto;
+}
+
+@font-face {
+    font-family: "Genshin1";
+    src: url("fonte_genshin/Genshin\ Impact\ DRIP\ FONT.ttf")
+format("truetype");
+}
+
+@font-face {
+    font-family: "Genshin2";
+    src: url("fonte_genshin/zhcn.ttf")
+format("truetype");
 }

@@ -1,6 +1,10 @@
+h1{
+    font-family: "Genshin1", sans-serif;
+}
+
 body{
     background-color: pink;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Genshin2", sans-serif;
 }
 
 
@@ -22,4 +26,37 @@ body {
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
+}
+
+ footer img{
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+}
+
+footer a{
+    margin: 20px;
+    text-align: center;
+}
+
+footer p{
+    font-size: 15px;
+    margin-top: 2px;
+}
+
+@font-face {
+    font-family: "Genshin1";
+    src: url("fonte_genshin/Genshin\ Impact\ DRIP\ FONT.ttf")
+format("truetype");
+}
+
+@font-face {
+    font-family: "Genshin2";
+    src: url("fonte_genshin/zhcn.ttf")
+format("truetype");
 }

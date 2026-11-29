@@ -1,5 +1,10 @@
+h1{
+    font-family: "Genshin1", sans-serif;
+}
+
 body {
     background-color: cornflowerblue;
+    font-family: "Genshin2", sans-serif;
 }
 
 header {
@@ -12,4 +17,16 @@ section {
 
 figure img {
 
+}
+
+@font-face {
+    font-family: "Genshin1";
+    src: url("fonte_genshin/Genshin\ Impact\ DRIP\ FONT.ttf")
+format("truetype");
+}
+
+@font-face {
+    font-family: "Genshin2";
+    src: url("fonte_genshin/zhcn.ttf")
+format("truetype");
 }
