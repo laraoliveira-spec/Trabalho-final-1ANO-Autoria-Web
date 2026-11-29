@@ -1,24 +1,76 @@
-h1{
+h1 {
     font-family: "Genshin1", sans-serif;
-    color: #374881;
+    color: #D9E2CF;
+    font-size: 42px;
+    text-shadow: 2px 2px 4px #25242F;
+    margin: 0;
+}
+
+header {
+    background-color: #374881;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #C4B582;
 }
 
 h2{
     color: #57609B;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #C4B582;
 }
-
 h3{
     color: #374881;
 }
 
 p{
     color: #25242f;
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #D9E2CF;
+    border: 2px solid #C4B582;
+    border-radius: 15px;
+    box-shadow: -8px 8px 0 #374881;
 }
 
 body {
     background-color: #b0c4de;
     font-family: "Genshin2", sans-serif;
+    margin: 0;
 }
+
+.galeria {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.galeria img:not([src*="_v2"]) {
+    width: 600px;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
+}
+
+.galeria img[src*="_v2"] {
+    width: 150px;
+    border: 2px solid #C4B582;
+    border-radius: 12px;
+    padding: 8px;
+    background: #D9E2CF;
+    box-sizing: border-box;
+}
+
 
 header {
 
