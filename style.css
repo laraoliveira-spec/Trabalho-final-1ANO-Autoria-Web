@@ -1,9 +1,22 @@
 h1{
     font-family: "Genshin1", sans-serif;
+    color: #374881;
 }
 
+h2 {
+    color: #374881;
+}
+
+p {
+    color: #25242f;
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    text-align: justify;
+    margin-bottom: 25px;
+}
 body{
-    background-color: pink;
+    background-color: #b0c4de;
     font-family: "Genshin2", sans-serif;
 }
 
@@ -16,16 +29,62 @@ ul{
     padding: 16px;
 }
 a{
-    color: white;
+    color:#57609B;
     text-decoration: none;
 }
 
-body {
-    background-image: url("image_favicon_e_fundo/fundo.jpeg");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-attachment: fixed;
+a:hover{
+    color: #bc9d52;
+}
+
+header {
+    text-align: center;
+}
+
+nav {
+    padding: 15px;
+    text-align: center;
+}
+
+main {
+     display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    padding: 15px;
+    flex: 1;
+}
+
+aside {
+    background-color: ;
+    padding: 20px;
+}
+
+.batata {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+article {
+    background-color: #57609B;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #bc9d52;
+}
+
+article p {
+    background-color:;
+    padding: 20px;
+}
+
+figure {
+    padding: 20px;
+    text-align: center;
+}
+
+figure img {
+    width: 700px;
+    height: 400px;
 }
 
  footer img{
