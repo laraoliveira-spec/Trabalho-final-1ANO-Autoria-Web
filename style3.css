@@ -1,9 +1,22 @@
 h1{
     font-family: "Genshin1", sans-serif;
+    color: #374881;
+}
+
+h2{
+    color: #57609B;
+}
+
+h3{
+    color: #374881;
+}
+
+p{
+    color: #25242f;
 }
 
 body {
-    background-color: cornflowerblue;
+    background-color: #b0c4de;
     font-family: "Genshin2", sans-serif;
 }
 
