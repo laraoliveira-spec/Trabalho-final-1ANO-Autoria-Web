@@ -1,14 +1,8 @@
 h1{
     font-family: "Genshin1", sans-serif;
-}
-
-body {
-    background-color: #b0c4de;
-    color:#25242f;
-    font-family: "Genshin2", sans-serif;
-}
-
-section {
+    text-align: center;
+    color: #C4B582;
+    text-shadow: 2px 2px 4px #25242F;
 }
 
 h2{
@@ -26,13 +20,53 @@ h4 {
     color: #374881;
 }
 
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+hr{
+    border-color: #c4b582;
+    width: 100%;
+    margin: auto;
+}
+
+body {
+    background-color: #b0c4de;
+    color:#25242f;
+    font-family: "Genshin2", sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #374881;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #C4B582;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+section {
+}
+
 figure img{
     width: 875px;
     height: 500px;
     display: block;
     margin: auto;
     border-radius: 20px;
-    border: 2px solid #bc9d52;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
 /*display: block e margin: auto centralizam a imagem.*/
 }
 
@@ -46,6 +80,24 @@ format("truetype");
     font-family: "Genshin2";
     src: url("fonte_genshin/zhcn.ttf")
 format("truetype");
+}
+
+.captura {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.captura figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.captura img {
+    
 }
 
 .galeria-primogemas {
