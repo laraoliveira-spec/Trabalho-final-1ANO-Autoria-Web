@@ -1,6 +1,6 @@
 h1{
     font-family: "Genshin1", sans-serif;
-    color: #374881;
+    color: #c4b582;
 }
 
 h2 {
@@ -37,18 +37,26 @@ a:hover{
     color: #bc9d52;
 }
 
+hr{
+    border-color: #c4b582;
+    width: 100%;
+    margin: auto;
+}
+
 header {
     text-align: center;
+    background-color: #374881;
+    padding: 20px;
 }
 
 nav {
-    padding: 15px;
+    padding: 5px;
     text-align: center;
 }
 
 main {
-     display: grid;
-    grid-template-columns: 1fr 2fr;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 15px;
     padding: 15px;
     flex: 1;
@@ -85,6 +93,7 @@ figure {
 figure img {
     width: 700px;
     height: 400px;
+    border-radius: 15px
 }
 
  footer img{

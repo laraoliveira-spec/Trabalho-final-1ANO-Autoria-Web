@@ -3,17 +3,27 @@ h1{
 }
 
 body {
-    background-color: lightsteelblue;
-    color:midnightblue;
+    background-color: #b0c4de;
+    color:#25242f;
     font-family: "Genshin2", sans-serif;
 }
 
 section {
-
 }
 
 h2{
     text-align: center;
+    color: #374881;
+}
+
+h3{
+    text-align: center;
+    color: #374881;
+}
+
+h4 {
+    text-align: center;
+    color: #374881;
 }
 
 figure img{
@@ -21,6 +31,8 @@ figure img{
     height: 500px;
     display: block;
     margin: auto;
+    border-radius: 20px;
+    border: 2px solid #bc9d52;
 /*display: block e margin: auto centralizam a imagem.*/
 }
 
