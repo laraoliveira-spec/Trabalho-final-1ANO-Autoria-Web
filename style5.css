@@ -1,7 +1,17 @@
 header h1{
     font-family: "Genshin1", sans-serif;
-    color: #374881;
+    color: #C4B582;
     text-align: center;
+    text-shadow: 2px 2px 4px #25242F
+}
+
+header{
+    background-color: #374881;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #C4B582;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 header p{
@@ -19,6 +29,7 @@ h3{
     color: #374881;
 }
 
+
 p{
     color: #25242f;
     font-size: 17px;
@@ -31,6 +42,7 @@ p{
 body{
     font-family: "Genshin2", sans-serif;
     background-color: #b0c4de;
+    margin: 0;
 }
 
 .elementos img{
@@ -38,7 +50,9 @@ body{
     margin: 0 auto;
     max-width: 100%;
     width: 400px;
-    border-radius: 20px;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
 }
 
 .reacoes {
@@ -58,6 +72,9 @@ body{
     width: 100%;
     height: 150px;
     object-fit: contain;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
 }
 
 .reacoes figcaption {
@@ -68,8 +85,9 @@ body{
     display: block;
     margin: 0 auto;
     max-width: 100%;
-    border-radius: 20px;
-    border: 2px solid #bc9d52;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
 }
 
 ul {
