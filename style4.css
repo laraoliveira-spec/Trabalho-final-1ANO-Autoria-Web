@@ -3,14 +3,17 @@ h1{
     color: #374881;
     text-align: center;
     margin-left: 200px;
+    font-size: 32px;
 }
 
 h2{
     color: #57609B;
+    font-size: 24px;
 }
 
 h3{
     color: #374881;
+    font-size: 20px;
 }
 
 header h3{

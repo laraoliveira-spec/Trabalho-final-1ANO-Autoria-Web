@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style4.css">
     <title>Personagens</title>
     <link rel="icon" type="image/x-icon" href="image_favicon_e_fundo/favicon.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style4.css">
 </head>
 <body>
+    <script src=https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js></script>
     <h1>Personagens</h1>
     <header>
         <nav>
@@ -49,7 +51,7 @@
 
                 <h3>Arconte - Venti</h3>
                     <figure>
-                        <img src="imagens/venti_img.jpeg" alt="Venti">
+                       <img src="imagens/venti_img.jpeg">
                     </figure>
                 <p>Ele é um bardo de espírito livre e amante do vinho de Mondstadt, o que contradiz sua identidade como Barbatos, o Arconte Anemo. </p>
                 <p>Às vezes, canta poemas antigos e outras vezes canta canções novas que ninguém nunca ouviu falar.</p>
@@ -1077,5 +1079,15 @@
                    Arma:Espadão</p>
         </section>
     </main>
+    <script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+    const tooltipList = [...tooltipTriggerList].map(el =>
+        new bootstrap.Tooltip(el, {
+            html: true,
+            placement: 'bottom'
+        })
+    );
+</script>
 </body>
 </html>
