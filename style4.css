@@ -97,3 +97,55 @@ format("truetype");
     src: url("fonte_genshin/zhcn.ttf")
 format("truetype");
 }
+
+
+.personagem {
+    position: relative;
+    width: 300px;
+    margin: 20px auto;
+    border: 3px solid #C4B582;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #374881;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.personagem img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    transition: transform 0.3s ease;
+}
+
+.descricao {
+    position: absolute;
+    inset: 3px;
+    background-color: rgba(55, 72, 129, 0.95);
+    color: #D9E2CF;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    overflow-y: auto;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    z-index: 2;
+}
+
+.personagem:hover .descricao,
+.personagem:focus-within .descricao {
+    opacity: 1;
+}
+
+.descricao h3,
+.descricao p {
+    color: #D9E2CF;
+    text-align: left;
+}
+
+.personagem:hover img {
+    transform: scale(1.05);
+}
