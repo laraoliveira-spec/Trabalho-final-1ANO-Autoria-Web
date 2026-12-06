@@ -1,3 +1,8 @@
+main {
+    padding: 15px;
+    box-sizing: border-box;
+}
+
 h1{
     font-family: "Genshin1", sans-serif;
     text-align: center;
@@ -28,9 +33,47 @@ p {
     margin-bottom: 25px;
 }
 
+
 table {
-    border-collapse: collapse;
-    width: 60%;
+    width: 500px;
+    max-width: 100%;
+    margin: 20px auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #D9E2CF;
+    color: #374881;
+    border: 2px solid #C4B582;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 #374881;
+    overflow: hidden;
+}
+
+th {
+    background-color: #374881;
+    color: #D9E2CF;
+    padding: 9px 12px;
+    border-bottom: 2px solid #C4B582;
+}
+
+td {
+    padding: 7px 12px;
+    border-bottom: 1px solid #C4B582;
+}
+
+td:nth-child(2) {
+    text-align: center;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+ul {
+    background-color: #D9E2CF;
+    color: #374881;
+    border-radius: 15px;
+    border: 1px solid #C4B582;
+    box-shadow: -6px 6px 0px #374881;
 }
 
 hr{
@@ -55,8 +98,6 @@ header {
     box-sizing: border-box;
 }
 
-section {
-}
 
 figure img{
     width: 875px;
@@ -96,10 +137,6 @@ format("truetype");
     margin: 0;
 }
 
-.captura img {
-    
-}
-
 .galeria-primogemas {
     display: flex;
     justify-content: center;
@@ -124,28 +161,6 @@ format("truetype");
     text-align: center;
     margin-top: 10px;
 }
-
-/*#primogemas {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-}
-
-#primogemas figure {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#primogemas img {
-    width: 300px;
-    height: 300px;
-}
-
-#primogemas figcaption {
-    text-align: center;
-    margin-top: 10px;
-}*/
 
 #exemplo img {
     width: 600px;

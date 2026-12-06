@@ -1,3 +1,8 @@
+main {
+    padding: 15px;
+    box-sizing: border-box;
+}
+
 header h1{
     font-family: "Genshin1", sans-serif;
     color: #C4B582;

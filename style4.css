@@ -41,6 +41,10 @@ p{
     color: #25242f;
 }
 
+a{
+    transition: 0.3s;
+}
+
 a:hover{
     color: #bc9d52;
 }

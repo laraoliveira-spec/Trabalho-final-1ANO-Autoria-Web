@@ -59,6 +59,19 @@ nav {
     text-align: center;
 }
 
+nav a {
+    display: block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #374881;
+    color: #C4B582;
+    transform: translateY(-3px);
+}
+
 main {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -68,7 +81,6 @@ main {
 }
 
 aside {
-    background-color: ;
     padding: 20px;
 }
 
@@ -86,7 +98,6 @@ article {
 }
 
 article p {
-    background-color:;
     padding: 20px;
 }
 
@@ -104,25 +115,54 @@ figure img {
     box-shadow: -6px 6px 0 #374881;
 }
 
- footer img{
-    width: 40px;
-    height: 40px;
-    border-radius: 100%;
+figcaption {
+    background-color: #D9E2CF;
+    color: #374881;
+    padding: 20px;
+    margin-top: 20px;
+    border: 2px solid #C4B582;
+    border-radius: 15px;
+    box-shadow: -5px 5px 0 #374881;
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.4px;
+    text-align: justify;
 }
 
-footer{
+footer {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #374881;
+    border-top: 3px solid #C4B582;
+    padding: 20px;
 }
 
-footer a{
-    margin: 20px;
+footer a {
+    margin: 8px;
     text-align: center;
+    color: #D9E2CF;
+    text-decoration: none;
 }
 
-footer p{
-    font-size: 15px;
-    margin-top: 2px;
+footer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #C4B582;
+    transition: 0.3s;
+}
+
+footer img:hover {
+    transform: scale(1.1);
+}
+
+footer p {
+    color: #D9E2CF;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px;
 }
 
 @font-face {
