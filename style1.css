@@ -252,12 +252,8 @@ format("truetype");
     gap: 10px;
 }
 
-
-/* AJUSTES GERAIS PARA CELULARES */
-
 @media (max-width: 768px) {
 
-    /* Evita que elementos ultrapassem a tela */
     * {
         box-sizing: border-box;
     }
@@ -266,7 +262,6 @@ format("truetype");
         overflow-x: hidden;
     }
 
-    /* Imagens */
     img {
         max-width: 100%;
     }
@@ -276,7 +271,6 @@ format("truetype");
         height: auto;
     }
 
-    /* Menu */
     nav ul {
         display: flex;
         flex-wrap: wrap;
@@ -289,31 +283,26 @@ format("truetype");
         padding: 8px;
     }
 
-    /* Conteúdo principal */
     main {
         grid-template-columns: minmax(0, 1fr);
         padding: 10px;
     }
 
-    /* Títulos */
     h1 {
         margin-left: 0;
         font-size: 26px;
         text-align: center;
     }
 
-    /* Figuras */
     figure {
         max-width: 100%;
         padding: 10px;
     }
 
-    /* Galerias */
     .galeria {
         flex-wrap: wrap;
     }
 
-    /* Rodapé */
     footer {
         flex-wrap: wrap;
         justify-content: center;
