@@ -111,6 +111,42 @@ figure img{
 /*display: block e margin: auto centralizam a imagem.*/
 }
 
+footer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #374881;
+    border-top: 3px solid #C4B582;
+    padding: 20px;
+}
+
+footer a {
+    margin: 8px;
+    text-align: center;
+    color: #D9E2CF;
+    text-decoration: none;
+}
+
+footer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #C4B582;
+    transition: 0.3s;
+}
+
+footer img:hover {
+    transform: scale(1.1);
+}
+
+footer p {
+    color: #D9E2CF;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px;
+}
+
 @font-face {
     font-family: "Genshin1";
     src: url("fonte_genshin/Genshin\ Impact\ DRIP\ FONT.ttf")
@@ -121,6 +157,32 @@ format("truetype");
     font-family: "Genshin2";
     src: url("fonte_genshin/zhcn.ttf")
 format("truetype");
+}
+
+.galeria-personagens {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria-personagens figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    width: 45%;
+}
+
+.galeria-personagens img {
+    width: 100%;
+    height: auto;
+}
+
+.galeria-personagens figcaption {
+    text-align: center;
+    margin-top: 10px;
 }
 
 .captura {
@@ -185,12 +247,6 @@ format("truetype");
 }
 
 #fase2 {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-}
-
-#qiqiechiori {
     display: flex;
     justify-content: center;
     gap: 10px;

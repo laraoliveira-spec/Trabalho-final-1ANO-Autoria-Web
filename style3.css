@@ -71,6 +71,41 @@ body {
     box-sizing: border-box;
 }
 
+footer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #374881;
+    border-top: 3px solid #C4B582;
+    padding: 20px;
+}
+
+footer a {
+    margin: 8px;
+    text-align: center;
+    color: #D9E2CF;
+    text-decoration: none;
+}
+
+footer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #C4B582;
+    transition: 0.3s;
+}
+
+footer img:hover {
+    transform: scale(1.1);
+}
+
+footer p {
+    color: #D9E2CF;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px;
+}
 
 @font-face {
     font-family: "Genshin1";
