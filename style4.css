@@ -137,56 +137,69 @@ format("truetype");
 format("truetype");
 }
 
-
 .personagem {
     position: relative;
     width: 300px;
+    height: 300px;
     margin: 20px auto;
+
     border: 3px solid #C4B582;
     border-radius: 12px;
     box-shadow: -6px 6px 0 #374881;
-    overflow: hidden;
+
     box-sizing: border-box;
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease-in-out;
 }
 
 .personagem img {
     display: block;
     width: 100%;
-    height: 300px;
+    height: 100%;
     object-fit: contain;
+
     border: none;
-    border-radius: 0;
+    border-radius: 9px;
     box-shadow: none;
-    transition: transform 0.3s ease;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
 }
 
-.descricao {
+.personagem .descricao {
     position: absolute;
-    inset: 3px;
-    background-color: rgba(55, 72, 129, 0.95);
+    inset: 0;
+
+    background-color: #374881;
     color: #D9E2CF;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    overflow-y: auto;
+
+    border-radius: 9px;
     padding: 15px;
     box-sizing: border-box;
-    border-radius: 8px;
-    z-index: 2;
-}
+    overflow-y: auto;
 
-.personagem:hover .descricao,
-.personagem:focus-within .descricao {
     opacity: 1;
+    transform: rotateY(180deg) translateZ(0.1px);
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
 }
 
-.descricao h3,
-.descricao p {
+.personagem .descricao h3,
+.personagem .descricao p {
     color: #D9E2CF;
     text-align: left;
 }
 
-.personagem:hover img {
-    transform: scale(1.05);
+.personagem:hover,
+.personagem:focus-within {
+    transform: perspective(1200px) rotateY(180deg) scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .personagem {
+        transition: none;
+    }
 }
 
 @media (max-width: 768px) {
@@ -245,4 +258,34 @@ format("truetype");
         justify-content: center;
     }
 
+}
+
+main section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px 20px;
+}
+
+main section > h2 {
+    width: 100%;
+    flex-basis: 100%;
+}
+
+.grupo-personagem {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grupo-personagem h3 {
+    width: 100%;
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.grupo-personagem .personagem {
+    margin: 0;
 }
